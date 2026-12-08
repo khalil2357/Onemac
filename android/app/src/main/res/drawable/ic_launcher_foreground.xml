@@ -1,0 +1,48 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Mac Display -->
+    <path
+        android:fillColor="#F4F8FF"
+        android:pathData="M24,33 C24,30.2 26.2,28 29,28 L65,28 C67.8,28 70,30.2 70,33 L70,56 C70,58.8 67.8,61 65,61 L29,61 C26.2,61 24,58.8 24,56 Z" />
+    <path
+        android:fillColor="#162A4D"
+        android:pathData="M27,34 C27,32.3 28.3,31 30,31 L64,31 C65.7,31 67,32.3 67,34 L67,55 C67,56.7 65.7,58 64,58 L30,58 C28.3,58 27,56.7 27,55 Z" />
+    <!-- Mac Stand -->
+    <path
+        android:fillColor="#DCE7F9"
+        android:pathData="M43,61 L51,61 L51,66 L43,66 Z" />
+    <path
+        android:fillColor="#DCE7F9"
+        android:pathData="M37,66 C37,65.2 37.7,64.5 38.5,64.5 L55.5,64.5 C56.3,64.5 57,65.2 57,66 C57,66.8 56.3,67.5 55.5,67.5 L38.5,67.5 C37.7,67.5 37,66.8 37,66 Z" />
+
+    <!-- Wireless signal arcs -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M42,41 A7,7 0 0,1 51,48"
+        android:strokeColor="#6EE7FF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,36 A12,12 0 0,1 56,48"
+        android:strokeColor="#6EE7FF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+
+    <!-- Phone Remote Card -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M60,44 C60,40.7 62.7,38 66,38 L78,38 C81.3,38 84,40.7 84,44 L84,74 C84,77.3 81.3,80 78,80 L66,80 C62.7,80 60,77.3 60,74 Z" />
+    <path
+        android:fillColor="#1199E8"
+        android:pathData="M62.5,44.5 C62.5,42.6 64.1,41 66,41 L78,41 C79.9,41 81.5,42.6 81.5,44.5 L81.5,73.5 C81.5,75.4 79.9,77 78,77 L66,77 C64.1,77 62.5,75.4 62.5,73.5 Z" />
+
+    <!-- Cursor pointer -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M68.5,51 L68.5,64 L71.8,60.8 L74.5,65.5 L76.8,64.2 L74.1,59.5 L78.5,59.0 Z" />
+</vector>
