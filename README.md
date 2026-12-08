@@ -77,6 +77,6 @@ Android pairing uses a one-time QR code and pins the Mac's TLS certificate finge
 
 ## Contributing
 
-Bug reports, feature ideas, and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow and local checks.
+OneMac is open source under the [MIT License](LICENSE). Contributions are welcome—read [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow and local checks.
 
-**License status:** this repository does not yet include a license. It is publicly viewable, but public visibility alone does not grant permission to reuse or redistribute the code. A license should be chosen and added before presenting this project as open source.
+You may use, modify, and redistribute the code under the license terms. Please retain the copyright and permission notice in copies or substantial portions of the software.

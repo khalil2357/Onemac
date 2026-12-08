@@ -45,4 +45,4 @@ Be respectful and constructive. Reviewers may request changes, tests, or clarifi
 
 ## License
 
-No license has been selected for this repository yet. Do not assume that public visibility grants permission to reuse or redistribute its code. The repository owner should add a license before accepting contributions as an open-source project.
+OneMac is distributed under the [MIT License](LICENSE). By submitting a contribution, you agree that it may be distributed under that license.
