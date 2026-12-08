@@ -5,6 +5,7 @@
 xcuserdata/
 
 # Swift and Android build output
+/.build/
 macOS/.build/
 macOS/build/
 android/.gradle/
