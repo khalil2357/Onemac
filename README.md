@@ -10,6 +10,26 @@ OneMac brings useful Mac maintenance and developer workflows together in a nativ
 - **Project tools:** manage development projects, inspect listening ports, and view system and hardware information.
 - **Android remote control:** pair with a Mac using QR pairing, discover it on the local network, and use an authenticated, TLS-encrypted connection for screen, input, file, and clipboard features.
 
+## Screenshots
+
+The following captures show the main OneMac sections. Device metrics, account and repository details, local project/database data, and third-party video previews have been hidden for public sharing.
+
+| Home | Clean My Mac |
+| --- | --- |
+| ![OneMac home](screenshots/01-home.png) | ![Clean My Mac](screenshots/02-cleaner.png) |
+
+| YouTube | Services |
+| --- | --- |
+| ![YouTube](screenshots/03-youtube.png) | ![Services](screenshots/04-services.png) |
+
+| GitHub | Project Hub |
+| --- | --- |
+| ![GitHub](screenshots/05-github.png) | ![Project Hub](screenshots/06-project-hub.png) |
+
+| Database Management |
+| --- |
+| ![Database Management](screenshots/07-database-management.png) |
+
 ## Project layout
 
 - `macOS/` — Swift 6 macOS app and tests (macOS 14 or later).

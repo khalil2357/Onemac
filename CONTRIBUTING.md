@@ -8,6 +8,7 @@ Thanks for helping improve OneMac. Issues and pull requests are welcome.
 - For a large change, open an issue first to agree on the approach.
 - Keep changes focused and include tests for behavior you add or fix.
 - Never include credentials, tokens, private keys, local machine paths, or personal data in a change.
+- `main` is protected: all changes must come through a pull request; direct pushes, force-pushes, and branch deletion are disabled.
 
 ## Development workflow
 
