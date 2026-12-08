@@ -10,6 +10,12 @@ OneMac brings useful Mac maintenance and developer workflows together in a nativ
 - **Project tools:** manage development projects, inspect listening ports, and view system and hardware information.
 - **Android remote control:** pair with a Mac using QR pairing, discover it on the local network, and use an authenticated, TLS-encrypted connection for screen, input, file, and clipboard features.
 
+## Download for macOS
+
+Download the latest installer from [GitHub Releases](https://github.com/khalil2357/Onemac/releases/latest). Open the `.dmg` and drag **OneMac** into **Applications**. The app requires macOS 14 or later and supports both Apple silicon and Intel Macs.
+
+This community build is not signed with an Apple Developer ID or notarized. On first launch, Control-click **OneMac** in Applications, choose **Open**, and confirm the macOS prompt.
+
 ## Screenshots
 
 The following captures show the main OneMac sections. Device metrics, account and repository details, local project/database data, and third-party video previews have been hidden for public sharing.
